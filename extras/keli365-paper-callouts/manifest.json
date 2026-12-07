@@ -1,0 +1,10 @@
+{
+  "id": "keli365-paper-callouts",
+  "name": "Keli365 Paper Callouts",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Insert the five Keli365 Paper callout cards (Note / Tip / Important / Warning / Caution) with Alt+1~5, with the default title pre-selected for quick renaming.",
+  "author": "Keli365",
+  "authorUrl": "https://keli365.com",
+  "isDesktopOnly": false
+}

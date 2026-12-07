@@ -1,0 +1,30 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temp
+*.log
+tmp/
+.tmp/
+*.tmp
+
+# Dependencies
+node_modules/
+
+# Release artifacts (uploaded to GitHub Releases, never committed)
+release/
+*.zip
+.tmp*
+
+# Preview build scratch
+preview-build/
+
+# Note: screenshot.png and screenshots/*.png ARE tracked — they are
+# required by the Obsidian community theme listing and the README.
