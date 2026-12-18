@@ -7,7 +7,7 @@
 同一套纸白配色，同一套页边距，同一套卡片语言——导出 PDF 后依然原样呈现。
 排版优先，颜色只用来承载含义。
 
-[![Obsidian](https://img.shields.io/badge/Obsidian-1.15%2B-7C3AED?logo=obsidian&logoColor=white)](https://obsidian.md)
+[![Obsidian](https://img.shields.io/badge/Obsidian-1.5%2B-7C3AED?logo=obsidian&logoColor=white)](https://obsidian.md)
 [![Typora](https://img.shields.io/badge/Typora-1.8%2B-2563EB?logo=typora&logoColor=white)](https://typora.io)
 [![License](https://img.shields.io/badge/License-MIT-E0623A)](./LICENSE)
 [![Made with CSS](https://img.shields.io/badge/Made%20with-CSS-1572B6?logo=css3&logoColor=white)](./theme.css)
@@ -133,6 +133,12 @@ Typora 的写作纸面锁定为 **210 mm**——正是 A4 的物理宽度，左�
 
 ## 自定义
 
+### Style Settings 可视化配置*（Obsidian）*
+
+安装社区插件 [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) 后，可直接在设置界面调节版心宽度、正文行距、是否显示内联文件名标题、H2 橙色短划、主题强调色及五类 Callout 胶囊配色，无需手写 CSS。
+
+### CSS 变量覆盖*（Obsidian &amp; Typora）*
+
 所有颜色都是 `--kp-` 前缀的 CSS 自定义属性，在 `:root` 中定义一次、在各夜间模式下各覆盖一次。改一行即可全局生效：
 
 ```css
@@ -149,7 +155,7 @@ Typora 的写作纸面锁定为 **210 mm**——正是 A4 的物理宽度，左�
 
 | | 最低版本 | 说明 |
 | --- | --- | --- |
-| Obsidian | 1.15.0 | 实时预览 + 阅读视图 + 导出 PDF |
+| Obsidian | 1.5.0 | 实时预览 + 阅读视图 + 导出 PDF + Style Settings |
 | Typora | 1.8+ | 基础排版支持 1.0+，五类 GitHub Alerts 需 1.8+；在 Windows 上验证，macOS / Linux 使用同一份 CSS |
 | 浏览器（HTML 导出） | 任意现代浏览器 | Chromium、Firefox、Safari |
 

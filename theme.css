@@ -2,7 +2,7 @@
    Keli365 Paper — Clean, Print-Ready CSS Theme for Obsidian & Typora
    MIT License | https://github.com/Keli365/keli365-paper-css
 
-   Obsidian edition (theme.css) · v1.0.0
+   Obsidian edition (theme.css) · v1.1.0
 
    · 正文西文 Consolas + 中文微软雅黑，正文行距 1.9；标题黑体 700
    · 亮点：橙色 H2 短划、卡内近上沿「备注」页签、五类 Callout 色板、
@@ -302,15 +302,22 @@ body {
 .markdown-source-view,
 .markdown-preview-view,
 .markdown-rendered {
-  --line-height-normal: 1.9;
+  --line-height-normal: var(--kp-line-height, 1.9);
 }
 
 /* 隐藏正文顶部的内联文件名标题（避免与文档一级标题 H1 重复；
-   编辑 / 阅读 / 打印 PDF 统一隐藏，顶部标签页与侧栏文件树仍保留文件名） */
-.markdown-source-view .inline-title,
-.markdown-preview-view .inline-title,
-.markdown-rendered .inline-title,
-.print .inline-title {
+   编辑 / 阅读 / 打印 PDF 统一隐藏，顶部标签页与侧栏文件树仍保留文件名；
+   可通过 Style Settings 开启 body.kp-show-inline-title 恢复显示） */
+body:not(.kp-show-inline-title) .markdown-source-view .inline-title,
+body:not(.kp-show-inline-title) .markdown-preview-view .inline-title,
+body:not(.kp-show-inline-title) .markdown-rendered .inline-title,
+body:not(.kp-show-inline-title) .print .inline-title {
+  display: none;
+}
+
+/* 可选：通过 Style Settings 隐藏 H2 底部橙色短划 */
+body.kp-hide-h2-underline .markdown-rendered :not(.inline-title) > h2::after,
+body.kp-hide-h2-underline .cm-s-obsidian .cm-line.HyperMD-header-2::after {
   display: none;
 }
 
@@ -1082,3 +1089,110 @@ body.csz-content-zoom .markdown-preview-view .markdown-preview-view .cbn-mark {
     font-size: .88em;
   }
 }
+
+
+/* @settings
+
+name: Keli365 Paper
+id: keli365-paper
+settings:
+  - id: kp-heading-typography
+    title: Typography & Layout
+    type: heading
+    level: 2
+    collapsed: false
+  - id: file-line-width
+    title: Reading column width
+    description: Width of the main note column (default 780px)
+    type: variable-number-slider
+    default: 780
+    min: 600
+    max: 1200
+    step: 20
+    format: px
+  - id: kp-line-height
+    title: Body line height
+    description: Line height for reading & editing views (default 1.9)
+    type: variable-number-slider
+    default: 1.9
+    min: 1.5
+    max: 2.2
+    step: 0.05
+  - id: kp-show-inline-title
+    title: Show inline file title
+    description: Display the note filename above H1 in editor, reading view, and PDF
+    type: class-toggle
+    default: false
+  - id: kp-hide-h2-underline
+    title: Hide H2 accent underline
+    description: Hide the short accent bar under H2 headings
+    type: class-toggle
+    default: false
+  - id: kp-heading-colors
+    title: Theme Colors
+    type: heading
+    level: 2
+    collapsed: true
+  - id: kp-accent
+    title: Accent color
+    description: H2 underline accent and checkboxes
+    type: variable-themed-color
+    format: hex
+    default-light: '#e0623a'
+    default-dark: '#f08a5e'
+  - id: kp-link
+    title: Link color
+    description: Internal and external links
+    type: variable-themed-color
+    format: hex
+    default-light: '#b94827'
+    default-dark: '#f08a5e'
+  - id: kp-code-bg
+    title: Code block background
+    type: variable-themed-color
+    format: hex
+    default-light: '#f8f8f8'
+    default-dark: '#151b23'
+  - id: kp-tbl-head
+    title: Table header background
+    type: variable-themed-color
+    format: hex
+    default-light: '#fdf0e7'
+    default-dark: '#2a2634'
+  - id: kp-heading-callouts
+    title: Callout Pill Colors
+    type: heading
+    level: 2
+    collapsed: true
+  - id: kp-note-tab
+    title: Note callout pill
+    type: variable-themed-color
+    format: hex
+    default-light: '#2563eb'
+    default-dark: '#3b82f6'
+  - id: kp-tip-tab
+    title: Tip callout pill
+    type: variable-themed-color
+    format: hex
+    default-light: '#059669'
+    default-dark: '#10b981'
+  - id: kp-important-tab
+    title: Important callout pill
+    type: variable-themed-color
+    format: hex
+    default-light: '#7c3aed'
+    default-dark: '#8b5cf6'
+  - id: kp-warning-tab
+    title: Warning callout pill
+    type: variable-themed-color
+    format: hex
+    default-light: '#ea580c'
+    default-dark: '#f97316'
+  - id: kp-caution-tab
+    title: Caution callout pill
+    type: variable-themed-color
+    format: hex
+    default-light: '#e11d48'
+    default-dark: '#f43f5e'
+
+*/

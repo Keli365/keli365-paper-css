@@ -3,6 +3,18 @@
 All notable changes to **Keli365 Paper** are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] — 2026-12-18
+
+### Added
+
+- **Obsidian Style Settings support** (`theme.css`): added a built-in `@settings` block so users can customize reading column width, body line height, inline title visibility, H2 accent underline, theme accent/link/code/table colors, and the five callout pill colors directly in the Obsidian UI.
+- **Companion plugin release archive**: packaged `extras/keli365-paper-callouts` as a ready-to-unzip release asset (`keli365-paper-callouts-1.1.0.zip`).
+
+### Changed
+
+- **Broader Obsidian compatibility**: lowered `minAppVersion` in `manifest.json` from `1.15.0` to `1.5.0` so users on earlier Obsidian 1.x releases can install directly from the community theme store.
+- **Typora submission guide**: aligned front-matter template in `community/SUBMIT_GUIDE.md` with `typora/theme.typora.io` (`layout: theme`, `category: theme`, `thumbnail`, `author_url`).
+
 ## [1.0.0] — 2026-12-07
 
 First public release. One design token set, two stylesheets — Obsidian and Typora — so a note reads the same in both apps and prints the same on paper.
@@ -37,4 +49,5 @@ First public release. One design token set, two stylesheets — Obsidian and Typ
 - No fonts are bundled. The theme requests Consolas, Microsoft YaHei and PingFang SC, all of which ship with Windows or macOS.
 - Every custom property is prefixed `--kp-` so the theme can be layered on top of another one without collisions.
 
+[1.1.0]: https://github.com/Keli365/keli365-paper-css/releases/tag/1.1.0
 [1.0.0]: https://github.com/Keli365/keli365-paper-css/releases/tag/1.0.0

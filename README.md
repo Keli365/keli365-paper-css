@@ -7,7 +7,7 @@
 One paper-white palette. One set of margins. One card language that survives PDF export.
 Typography first — colour only where it carries meaning.
 
-[![Obsidian](https://img.shields.io/badge/Obsidian-1.15%2B-7C3AED?logo=obsidian&logoColor=white)](https://obsidian.md)
+[![Obsidian](https://img.shields.io/badge/Obsidian-1.5%2B-7C3AED?logo=obsidian&logoColor=white)](https://obsidian.md)
 [![Typora](https://img.shields.io/badge/Typora-1.8%2B-2563EB?logo=typora&logoColor=white)](https://typora.io)
 [![License](https://img.shields.io/badge/License-MIT-E0623A)](./LICENSE)
 [![Made with CSS](https://img.shields.io/badge/Made%20with-CSS-1572B6?logo=css3&logoColor=white)](./theme.css)
@@ -133,6 +133,12 @@ Shortcuts are registered as defaults — rebind them any time in **Settings → 
 
 ## Customising
 
+### Style Settings plugin *(Obsidian)*
+
+Install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) community plugin to tune column width, line height, inline title visibility, H2 underline, theme colors and callout pills from the UI — no CSS editing required.
+
+### CSS variables *(Obsidian &amp; Typora)*
+
 Every colour is a CSS custom property prefixed `--kp-`, defined once in `:root` and once per dark mode. Change one line and the whole theme follows:
 
 ```css
@@ -149,7 +155,7 @@ Useful knobs: `--kp-font-body`, `--kp-mono`, `--kp-tbl-head`, `--kp-code-bg`, `-
 
 | | Minimum | Notes |
 | --- | --- | --- |
-| Obsidian | 1.15.0 | Live Preview + Reading view + PDF export |
+| Obsidian | 1.5.0 | Live Preview + Reading view + PDF export + Style Settings |
 | Typora | 1.8+ | Core typography works on 1.0+; GitHub Alerts require 1.8+. Tested on Windows; macOS/Linux use the same CSS |
 | Browsers (HTML export) | Any modern browser | Chromium, Firefox, Safari |
 
