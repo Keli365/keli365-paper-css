@@ -12,7 +12,7 @@ Typography first — colour only where it carries meaning.
 [![License](https://img.shields.io/badge/License-MIT-E0623A)](./LICENSE)
 [![Made with CSS](https://img.shields.io/badge/Made%20with-CSS-1572B6?logo=css3&logoColor=white)](./theme.css)
 
-**[简体中文](./README.zh-CN.md)** · [Features](#features) · [Install](#installation) · [Callouts](#callout-syntax) · [Changelog](./CHANGELOG.md)
+**English** · **[简体中文](./README.zh-CN.md)** · **[繁體中文](./README.zh-TW.md)** · [Features](#features) · [Install](#installation) · [Callouts](#callout-syntax) · [Changelog](./CHANGELOG.md)
 
 <img src="./screenshot.png" alt="Keli365 Paper — light and dark side by side" width="100%">
 

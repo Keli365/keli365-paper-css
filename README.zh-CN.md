@@ -12,7 +12,7 @@
 [![License](https://img.shields.io/badge/License-MIT-E0623A)](./LICENSE)
 [![Made with CSS](https://img.shields.io/badge/Made%20with-CSS-1572B6?logo=css3&logoColor=white)](./theme.css)
 
-**[English](./README.md)** · [核心特性](#核心特性) · [安装](#安装) · [Callout 语法](#callout-语法) · [更新日志](./CHANGELOG.md)
+**[English](./README.md)** · **简体中文** · **[繁體中文](./README.zh-TW.md)** · [核心特性](#核心特性) · [安装](#安装) · [Callout 语法](#callout-语法) · [更新日志](./CHANGELOG.md)
 
 <img src="./screenshot.png" alt="Keli365 Paper 日间与夜间双态" width="100%">
 
